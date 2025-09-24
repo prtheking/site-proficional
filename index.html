@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <h1>Meu Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chart-line"></i> Relatórios</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Configurações</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Filtros -->
+        <section class="filters">
+            <label for="monthSelect">Mês:</label>
+            <select id="monthSelect">
+                <option value="Jan">Janeiro</option>
+                <option value="Fev">Fevereiro</option>
+                <option value="Mar">Março</option>
+                <option value="Abr">Abril</option>
+                <option value="Mai">Maio</option>
+                <option value="Jun">Junho</option>
+            </select>
+
+            <label for="productSelect">Produto:</label>
+            <select id="productSelect">
+                <option value="A">Produto A</option>
+                <option value="B">Produto B</option>
+                <option value="C">Produto C</option>
+                <option value="D">Produto D</option>
+            </select>
+        </section>
+
+        <!-- Cards -->
+        <section class="cards">
+            <div class="card" id="card-users">
+                <i class="fas fa-users card-icon"></i>
+                <h2>Usuários</h2>
+                <p id="user-count">0</p>
+            </div>
+            <div class="card" id="card-sales">
+                <i class="fas fa-dollar-sign card-icon"></i>
+                <h2>Vendas</h2>
+                <p id="sales-count">0</p>
+            </div>
+            <div class="card" id="card-tasks">
+                <i class="fas fa-tasks card-icon"></i>
+                <h2>Tarefas</h2>
+                <p id="tasks-count">0</p>
+            </div>
+        </section>
+
+        <!-- Gráficos -->
+        <section class="chart-section">
+            <h2>Gráfico de Vendas</h2>
+            <canvas id="salesChart"></canvas>
+        </section>
+
+        <section class="chart-section">
+            <h2>Usuários por Região</h2>
+            <canvas id="usersRegionChart"></canvas>
+        </section>
+
+        <section class="chart-section">
+            <h2>Participação de Produtos</h2>
+            <canvas id="productsPieChart"></canvas>
+        </section>
+
+        <!-- Ranking de vendedores -->
+        <section class="chart-section">
+            <h2>Ranking de Vendedores</h2>
+            <table class="ranking-table" id="vendedoresTable">
+                <thead>
+                    <tr>
+                        <th>Posição</th>
+                        <th>Vendedor</th>
+                        <th>Vendas</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <section class="chart-section">
+            <h2>Gráfico Horizontal de Vendedores</h2>
+            <canvas id="vendedoresChart"></canvas>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Meu Dashboard</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
